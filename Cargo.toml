@@ -1,0 +1,17 @@
+[package]
+name = "mousetrap"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+description = "Puts fake password files on your PC and tells you which program opened them"
+license = "MIT"
+repository = "https://github.com/illusiveo/mousetrap"
+keywords = ["windows", "security", "infostealer", "honeypot", "malware"]
+categories = ["command-line-utilities"]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
